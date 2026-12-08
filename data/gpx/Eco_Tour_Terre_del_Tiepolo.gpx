@@ -1,0 +1,61 @@
+<gpx version="1.1" creator="Claudio">
+  
+  <metadata>
+    <name>Eco Tour #01 - Terre del Tiepolo </name>
+  </metadata>
+  <trk>
+    <name>Eco Tour #01 Garmin</name>
+    <trkseg>
+
+```
+  <!-- Spinea Start -->
+  <trkpt lat="45.4923" lon="12.1590"/>
+  <trkpt lat="45.4950" lon="12.1580"/>
+  <trkpt lat="45.5000" lon="12.1550"/>
+
+  <!-- Verso Martellago -->
+  <trkpt lat="45.5100" lon="12.1520"/>
+  <trkpt lat="45.5200" lon="12.1505"/>
+  <trkpt lat="45.5300" lon="12.1480"/>
+  <trkpt lat="45.5430" lon="12.1502"/>
+
+  <!-- Salzano -->
+  <trkpt lat="45.5400" lon="12.1400"/>
+  <trkpt lat="45.5380" lon="12.1300"/>
+  <trkpt lat="45.5350" lon="12.1200"/>
+  <trkpt lat="45.5332" lon="12.1105"/>
+
+  <!-- Noale -->
+  <trkpt lat="45.5380" lon="12.1000"/>
+  <trkpt lat="45.5400" lon="12.0900"/>
+  <trkpt lat="45.5450" lon="12.0800"/>
+  <trkpt lat="45.5504" lon="12.0636"/>
+
+  <!-- Zianigo -->
+  <trkpt lat="45.5400" lon="12.0700"/>
+  <trkpt lat="45.5300" lon="12.0800"/>
+  <trkpt lat="45.5150" lon="12.0950"/>
+  <trkpt lat="45.5055" lon="12.1038"/>
+
+  <!-- Mirano -->
+  <trkpt lat="45.5000" lon="12.1200"/>
+  <trkpt lat="45.4959" lon="12.1297"/>
+
+  <!-- Rientro Spinea -->
+  <trkpt lat="45.4920" lon="12.1400"/>
+  <trkpt lat="45.4923" lon="12.1590"/>
+
+</trkseg>
+```
+
+  </trk>
+
+  <!-- Waypoints -->
+
+<wpt lat="45.4923" lon="12.1590"><name>Start Spinea</name></wpt> <wpt lat="45.5430" lon="12.1502"><name>Laghetti Martellago</name></wpt> <wpt lat="45.5332" lon="12.1105"><name>Salzano</name></wpt> <wpt lat="45.5504" lon="12.0636"><name>Noale</name></wpt> <wpt lat="45.5055" lon="12.1038"><name>Zianigo</name></wpt> <wpt lat="45.4959" lon="12.1297"><name>Mirano</name></wpt>
+
+</gpx>
+
+
+
+
